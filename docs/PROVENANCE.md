@@ -1,0 +1,11 @@
+# Provenance and invented data
+
+The public [ACM womENcourage 2025 hackathon](https://womencourage.acm.org/2025/index.php/join-the-hackathon/) official challenge page describes technology-based educational methods, learning and critical thinking. Rule Sash uses only that broad education theme as inspiration for an original finite logic activity. It does not reproduce or implement an entrant's work, use event data, make claims of attendance or awards, or imply ACM endorsement. The source link is a reference, not affiliation.
+
+All swatch conditions, labels, rules, scenarios and artwork are independently invented. There are no observed textiles, inventories, empirical measurements, learners' data or personal records. The four binary features are arbitrary independent classroom assumptions, not a real representation of fabric characteristics. The rack labels are fictional and have no relationship to access, eligibility, law, safety or an actual classification workflow.
+
+The complete universe is analytically generated rather than downloaded: enumerate integer IDs from 0 to 15 and map the four bits to Stripe, Dot, Border, Raised respectively. Preset rules are fixed local JSON authored for three examples: a deliberately tangled rulebook, a clear partition by Stripe, and an empty rulebook. A record of each state's matching rules and output set is generated at runtime in memory. No dataset license or reuse permission is required for these independently invented facts; no separate software reuse license is granted by the preview.
+
+The cover is original vector geometry with patterned fills and woven-color motifs. The swatch cards use CSS geometry and text labels. No external fonts, icons, imagery, code, official branding, audio or event artwork are incorporated. The educational definitions are ordinary Boolean conjunction and set comparison. The [model guide](MODEL.md) provides all formulas and independent reproducibility steps.
+
+The application does not estimate learning outcomes or report real-world effectiveness. Its only quantitative claims are checks of the completely specified finite model. External links are offered for conceptual context and opened only when selected.
