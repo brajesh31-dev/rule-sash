@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 410" role="img" aria-labelledby="title">
+<title id="title">A geometric woven sampler in indigo, ochre and warm linen</title>
+<defs><pattern id="warp" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M1 0v8M5 0v8" stroke="#f4e8cc" stroke-opacity=".25"/><path d="M0 3h8M0 7h8" stroke="#222c3d" stroke-opacity=".18"/></pattern><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="6" fill="#e9c77f"/></pattern></defs>
+<g transform="translate(104 41) rotate(-5 190 150)">
+<rect x="10" y="11" width="394" height="306" fill="#182a3c" opacity=".16"/><rect width="394" height="306" fill="#e5d6b3" stroke="#8b7653"/>
+<g fill="#263b56"><rect x="23" y="24" width="168" height="120"/><rect x="203" y="155" width="168" height="124"/></g>
+<g fill="#b77928"><rect x="203" y="24" width="168" height="120"/><rect x="23" y="155" width="168" height="124"/></g>
+<g fill="none" stroke="#ead4a2" stroke-width="9"><path d="M35 40v90M61 40v90M87 40v90M113 40v90M139 40v90M165 40v90"/><path d="M213 169h148M213 196h148M213 223h148M213 251h148"/></g>
+<rect x="203" y="24" width="168" height="120" fill="url(#dots)"/><rect x="39" y="171" width="136" height="92" fill="none" stroke="#f6e5bd" stroke-width="8"/><path d="M58 188h98v58H58z" fill="none" stroke="#263b56" stroke-width="5"/>
+<rect x="23" y="24" width="348" height="255" fill="url(#warp)"/>
+<g stroke="#8c7758" stroke-width="2"><path d="M5 306v18M15 306v18M25 306v18M35 306v18M45 306v18M55 306v18M65 306v18M75 306v18M85 306v18M95 306v18M105 306v18M115 306v18M125 306v18M135 306v18M145 306v18M155 306v18M165 306v18M175 306v18M185 306v18M195 306v18M205 306v18M215 306v18M225 306v18M235 306v18M245 306v18M255 306v18M265 306v18M275 306v18M285 306v18M295 306v18M305 306v18M315 306v18M325 306v18M335 306v18M345 306v18M355 306v18M365 306v18M375 306v18M385 306v18"/></g>
+</g>
+<g fill="#283b50" font-family="Georgia,serif" font-size="14"><text x="410" y="32">SAMPLE / 01</text><text x="117" y="393">4 CONDITIONS · 16 STATES</text></g><circle cx="540" cy="340" r="23" fill="#ac732a"/><circle cx="540" cy="340" r="17" fill="none" stroke="#f0d3a4"/>
+</svg>
