@@ -62,6 +62,14 @@ An output-preserving removal means each case's set of labels stays exactly equal
 
 Inspired by the broad education and critical-thinking challenge in the official [ACM womENcourage 2025 hackathon](https://womencourage.acm.org/2025/index.php/join-the-hackathon/) brief. The project is independently authored and not a participant, entry, result, award or affiliated product. No event datasets, software, logos or participant material are incorporated. See [provenance](docs/PROVENANCE.md).
 
+## Verified source preview
+
+The [live rulebook](https://brajesh31-dev.github.io/rule-sash/) was checked at the exact [source baseline dee24b3](https://github.com/brajesh31-dev/rule-sash/commit/dee24b3e480ffd7655d6206ce0f4b392813d3775). [Pages verification](https://github.com/brajesh31-dev/rule-sash/actions/runs/52339150188) and [CodeQL](https://github.com/brajesh31-dev/rule-sash/actions/runs/52339150093) passed. All ten direct static paths matched the expected deployed bytes, and an unknown route returned the custom HTTP 404.
+
+Actual live interaction recorded the default distribution of eight single matches, two consistent overlaps, four conflicts and two unmatched cases; R3 was identified as outcome-redundant. Removing R3 changed the distribution to 10/0/4/2, and Undo restored 8/2/4/2. Changing R2 to Indigo changed it to 8/6/0/2. Filtering consistent overlaps and selecting Swatch 11 displayed R1 and R3 matching Indigo and R2 failing Dot. The Two clear racks preset produced 16/0/0/0.
+
+The recorded security review found zero open CodeQL, malware, Dependabot or secret-scanning alerts. These are verified point-in-time checks, not a comprehensive security or real decision-system certification. See [testing and verification](docs/TESTING.md) for details.
+
 ## Documentation and maintenance
 
 - [Finite logic model and examples](docs/MODEL.md)
