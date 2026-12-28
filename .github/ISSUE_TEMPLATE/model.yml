@@ -1,0 +1,16 @@
+name: Logic discrepancy
+description: Report an incorrect finite match, status or outcome-set comparison.
+title: "[Model]: "
+body:
+  - type: textarea
+    id: rules
+    attributes:
+      label: Fictional rulebook and affected swatches
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Independently expected matching rules/output set and actual result
+    validations:
+      required: true
