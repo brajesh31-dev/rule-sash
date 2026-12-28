@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A local rulebook laboratory: test all 16 invented textile swatches against editable logical rules.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://brajesh31-dev.github.io/rule-sash/">
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./sash.svg" type="image/svg+xml">
+<title>Rule Sash | Swatch logic laboratory</title>
+</head>
+<body>
+<a class="skip" href="#lab-heading">Skip to rulebook</a>
+<header class="mast"><strong>R / S</strong><span>Studio of finite patterns</span><span>Field card 01</span></header>
+<main>
+<section class="hero">
+<div><p class="overline">A logic study in cloth</p><h1>Rule<br><em>Sash.</em></h1><p>One small fictional rulebook. Sixteen possible swatches. Find every gap, overlap and contradiction, then change the rules yourself.</p></div>
+<img src="./sash.svg" alt="Original woven geometric swatch sampler with indigo and ochre threads">
+</section>
+<p id="loading" role="status">Opening the local pattern book…</p>
+<section id="load-error" hidden><p>Rulebook unavailable.</p><button id="retry">Retry</button></section>
+<section id="lab" hidden>
+<div class="lab-head"><div><p class="overline">01 / the rulebook</p><h2 id="lab-heading" tabindex="-1">Set the weave.</h2></div>
+<label>Practice set<select id="preset"></select></label></div>
+<p>Each rule requires Yes, No or Any for four binary features. Matching rules assign a fictional rack label. The rules are unordered: all matches count.</p>
+<div class="controls"><button id="add">Add rule</button><button id="undo" class="secondary">Undo</button><button id="reset" class="secondary">Reset practice set</button><span id="limit"></span></div>
+<p id="error" role="alert" hidden></p>
+<div id="rules"></div>
+<p id="no-rules" hidden>No rules. All sixteen swatches are unmatched. Add a rule to begin.</p>
+<div class="reading">
+<section class="pattern-book" aria-label="All swatches">
+<div class="lab-head"><div><p class="overline">02 / the sampler</p><h2>Every possible swatch.</h2></div><label>Show cases<select id="filter"><option value="all">All 16</option><option value="single">Single match</option><option value="overlap">Consistent overlap</option><option value="conflict">Conflict</option><option value="gap">No matches</option></select></label></div>
+<div id="counts" class="counts" aria-label="Global counts"></div>
+<p id="summary" role="status" aria-live="polite"></p>
+<p id="no-cases" hidden>No swatches match this filter.</p>
+<div id="cases"></div>
+</section>
+<aside id="trace" class="trace" aria-label="Selected case trace">
+<p class="overline">03 / trace card</p><h2 id="trace-title">Swatch</h2><div id="trace-content"></div>
+</aside>
+</div>
+<section class="context"><p class="overline">04 / reading the results</p><h2>Overlap is not necessarily conflict.</h2><p>When rules agree on a rack, their overlap is consistent. When both rack labels appear, the case conflicts. A rule is outcome-redundant if removing it changes no case's set of assigned rack labels, even if match multiplicity changes. The sixteen states are the entire fictional four-feature universe, not a sample of real data.</p><p>Independent educational concept inspired by the <a href="https://womencourage.acm.org/2025/index.php/join-the-hackathon/">ACM womENcourage 2025 hackathon</a> educational methods and critical-thinking theme, not an entry, participant result or affiliation.</p></section>
+</section>
+</main>
+<footer>Rule Sash · invented labels only · local memory, no uploads or real decisions</footer>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
