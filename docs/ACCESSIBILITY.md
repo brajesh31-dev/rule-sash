@@ -1,0 +1,11 @@
+# Accessibility and interaction
+
+The rulebook uses labeled native select controls and native buttons. The skip link leads to the rulebook heading. Rule condition labels include the specific rule ID and feature name. Keyboard focus is visible, and editing a rule recreates the row while restoring focus to its corresponding control. Addition moves focus to the new rule's first condition. Removing a rule attempts to move focus to the next remove control, otherwise to Add. Undo focuses Reset when no further history remains. The six-rule cap and lack of undo history use native disabled states.
+
+Pattern visuals are supplementary. Every case button contains its swatch number, status and compact binary code, with a full accessible name describing each feature and status. Selected case uses aria-pressed. The trace repeats all feature states and shows which rules matched, which failed and their failing features. Rack names are explicit text. The color palette is not the sole carrier of conflict, overlap or gap status.
+
+Global counts are labeled and a polite status region announces recomputed totals. The case filter does not change global statistics. If the current selection is filtered away, the first visible case is selected; when no cases qualify, the trace is hidden and a clear empty message appears. Blank rulebook separately shows that all sixteen swatches are unmatched. A malformed local catalogue shows a retry control; unexpected edit errors use an alert.
+
+Layouts adapt to narrow widths, using multi-column rule rows on desktop and stacked controls on small screens. Swatch cards reduce from four to two columns; labels and traces wrap. Reduced motion disables visual transitions. The prepared hosted browser fixture asserts keyboard selection, focus restoration, disabled states, actual filtered counts, contradictions, edits, undo, empty states, recovery and lack of document overflow at four viewport widths in both motion preferences.
+
+No exhaustive screen-reader, contrast, low-vision, forced-colors, zoom, or user evaluation has been completed at candidate stage. This is not an accessibility conformance certification. Report specific failures with invented examples and viewport or assistive technology details without personal data.
