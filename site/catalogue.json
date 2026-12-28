@@ -1,0 +1,23 @@
+{
+  "presets": [
+    {
+      "id":"mixed","name":"Tangled swatches",
+      "rules":[
+        {"id":"r1","when":["yes","any","any","any"],"output":"indigo"},
+        {"id":"r2","when":["any","yes","any","any"],"output":"ochre"},
+        {"id":"r3","when":["yes","no","yes","any"],"output":"indigo"},
+        {"id":"r4","when":["no","no","yes","any"],"output":"ochre"}
+      ]
+    },
+    {
+      "id":"clean","name":"Two clear racks",
+      "rules":[
+        {"id":"r1","when":["yes","any","any","any"],"output":"indigo"},
+        {"id":"r2","when":["no","any","any","any"],"output":"ochre"}
+      ]
+    },
+    {
+      "id":"blank","name":"Blank rulebook","rules":[]
+    }
+  ]
+}
